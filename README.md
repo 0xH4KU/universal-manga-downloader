@@ -5,6 +5,22 @@
 ![Last Updated](https://img.shields.io/badge/last%20updated-2025--12--18-informational)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/0xH4KU/universal-manga-downloader)
 
+> [!WARNING]
+> **Bato parser is currently unavailable**
+>
+> **Batoto Shutdown Notice (2026-01-20)**
+>
+> Based on the [CBR report](https://www.cbr.com/batoto-manga-shutdown-confirm/) and confirmation from the Bato Discord server, Bato has shut down due to legal issues, including the closure of all mirror sites.
+>
+> This downloader started as a modest, dedicated Bato tool. It later expanded to MangaDex and gradually evolved into the plugin-based system that supports many manga sources today. Even so, Bato has always been the core of this project and our most recommended, most used source. We pay our highest respect to Bato's role in the community and the years of work that made it so special.
+>
+> **Current Status and Next Steps:**
+> - **MangaDex:** Due to site design constraints and other unknown factors, incomplete parsing can still occur; we are working to improve this.
+> - **Alternatives:** If a reliable Bato successor emerges, we will prioritize integration and support.
+> - **Handling existing Bato-related content:** We will keep Bato-related content for now rather than remove it immediately. First, the current Bato parser is mature, so it can be reused if new sites adopt the Bato framework. Second, it serves as a tribute to Bato's contributions to the community. Third, a full removal is large in scope and not the priority under current circumstances.
+>
+> **RIP Batoto**
+
 Universal Manga Downloader (UMD) is a Tkinter desktop app that searches Bato and MangaDex, queues chapters, downloads page images, and converts them into PDF or CBZ archives. Everything runs locally and is extensible through parser/converter plugins discovered at runtime.
 
 ## Table of Contents
