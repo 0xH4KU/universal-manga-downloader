@@ -3,4 +3,4 @@ beautifulsoup4==4.14.3
 Pillow==12.1.0
 cloudscraper==1.2.71
 sv-ttk==2.6.1
-packaging==25.0
+packaging==26.0
